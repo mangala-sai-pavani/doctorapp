@@ -1,0 +1,73 @@
+
+*{
+    margin:0;
+}
+    header{
+    background: blueviolet;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 10px;
+}
+header>h1{
+    color: white;
+}
+button{
+    padding:10px;
+    margin:10px;
+}
+.s1{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.s1>div{
+    padding: 40px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    
+}
+
+.doctorcontainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+   
+}
+.card{
+    padding: 20px;
+    box-shadow: 0 0 3px 0px;
+    text-align: center;
+    
+}
+
+.addnewdoctor{
+    margin-top: 20px;
+    margin-bottom: 0px;
+    
+}
+.form-container{
+
+    margin: 45px;
+    border: 3px solid rgb(16, 16, 16);
+    padding: 20px;
+    display: grid;
+}
+.form-container>button{
+    background: black;
+    color: white;
+    width: 100%;
+    padding: 10px;
+}
+.form-container>input,.form-container>select,.text-field{
+    display: inline-block;
+    width: 93%;
+    padding: 20px;
+    margin: 10px;
+
+}
+
+
